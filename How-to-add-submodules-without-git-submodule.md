@@ -29,6 +29,6 @@ git add path/to/submodule
 
 ### Add submodule without any network request, knowing commit hash
 ```sh
-git update-index --add --cacheinfo 160000,COMMIT_HASH,PATH_TO_SUBMODULE
+git update-index --add --cacheinfo 160000,COMMIT_HASH,ABSOLUTE_PATH_TO_SUBMODULE
 #                                   ^ 160000 is a folder permission
 ```
